@@ -1,0 +1,19 @@
+
+# Simulation output files
+sim/*.vcd
+sim/*.vvp
+sim/*.out
+sim/spi_sim
+
+# Compiled simulation files
+*.vvp
+*.out
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
